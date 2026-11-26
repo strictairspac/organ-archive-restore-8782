@@ -1,0 +1,29 @@
+{
+  "schema": "pressure-restore/v1",
+  "blocked": true,
+  "status": "source_verification_failed",
+  "source_verification": {
+    "report": "source_verification",
+    "name": "old_volume.json",
+    "path": "/workspace/restoration/input_corrupt/old_volume.json",
+    "bytes": 2095,
+    "sha256": "6ef2e86bdc0373b10e3e0b4838b23561fdb8c62f25f902b185c6964cf231a522",
+    "expected_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+    "sidecar_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+    "digest_match": false,
+    "utf8_decodable": true,
+    "bom_utf8": false,
+    "contains_nul": false,
+    "status": "digest_mismatch",
+    "verified": false
+  },
+  "restored_orders": [],
+  "restored_readings": [],
+  "quarantined_orders": [],
+  "trace": [],
+  "readback_reconciliation": null,
+  "summary": "旧卷原始字节核验未通过，已在解析前阻断复原。",
+  "restored_count": 0,
+  "quarantined_count": 0,
+  "ok": false
+}

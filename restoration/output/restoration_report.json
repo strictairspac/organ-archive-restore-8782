@@ -1,0 +1,1810 @@
+{
+  "schema": "pressure-restore/v1",
+  "blocked": false,
+  "status": "restored_with_quarantine",
+  "source_verification": {
+    "report": "source_verification",
+    "name": "old_volume.json",
+    "path": "/workspace/restoration/input/old_volume.json",
+    "bytes": 2095,
+    "sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+    "expected_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+    "sidecar_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+    "digest_match": true,
+    "utf8_decodable": true,
+    "bom_utf8": false,
+    "contains_nul": false,
+    "status": "verified",
+    "verified": true
+  },
+  "organs": [
+    {
+      "organ_id": "ORG-17",
+      "label": "橡山礼堂管风琴"
+    },
+    {
+      "organ_id": "ORG-22",
+      "label": "澄木教学厅管风琴"
+    },
+    {
+      "organ_id": "ORG-31",
+      "label": "青松排练厅管风琴"
+    }
+  ],
+  "restored_orders": [
+    {
+      "visit_id": "W-1131",
+      "organ_id": "ORG-17",
+      "service_day": "2026-11-10",
+      "patrol_remark": "巡修：触点四组已换，后场漏风待复查。",
+      "巡修备注": "巡修：触点四组已换，后场漏风待复查。",
+      "organ": {
+        "organ_id": "ORG-17",
+        "label": "橡山礼堂管风琴"
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "visit_id": "W-1138",
+      "organ_id": "ORG-22",
+      "service_day": "2026-11-15",
+      "patrol_remark": "北侧音管偏低，复测需搭架；备注含\t制表符与首尾空格。 ",
+      "巡修备注": "北侧音管偏低，复测需搭架；备注含\t制表符与首尾空格。 ",
+      "organ": {
+        "organ_id": "ORG-22",
+        "label": "澄木教学厅管风琴"
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "visit_id": "W-1147",
+      "organ_id": "ORG-22",
+      "service_day": "2026-11-20",
+      "patrol_remark": "新厅首次巡修，稳压观察。",
+      "巡修备注": "新厅首次巡修，稳压观察。",
+      "organ": {
+        "organ_id": "ORG-22",
+        "label": "澄木教学厅管风琴"
+      },
+      "restoration_status": "restored"
+    }
+  ],
+  "restored": [
+    {
+      "visit_id": "W-1131",
+      "organ_id": "ORG-17",
+      "service_day": "2026-11-10",
+      "patrol_remark": "巡修：触点四组已换，后场漏风待复查。",
+      "巡修备注": "巡修：触点四组已换，后场漏风待复查。",
+      "organ": {
+        "organ_id": "ORG-17",
+        "label": "橡山礼堂管风琴"
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "visit_id": "W-1138",
+      "organ_id": "ORG-22",
+      "service_day": "2026-11-15",
+      "patrol_remark": "北侧音管偏低，复测需搭架；备注含\t制表符与首尾空格。 ",
+      "巡修备注": "北侧音管偏低，复测需搭架；备注含\t制表符与首尾空格。 ",
+      "organ": {
+        "organ_id": "ORG-22",
+        "label": "澄木教学厅管风琴"
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "visit_id": "W-1147",
+      "organ_id": "ORG-22",
+      "service_day": "2026-11-20",
+      "patrol_remark": "新厅首次巡修，稳压观察。",
+      "巡修备注": "新厅首次巡修，稳压观察。",
+      "organ": {
+        "organ_id": "ORG-22",
+        "label": "澄木教学厅管风琴"
+      },
+      "restoration_status": "restored"
+    }
+  ],
+  "orders": [
+    {
+      "visit_id": "W-1131",
+      "organ_id": "ORG-17",
+      "service_day": "2026-11-10",
+      "patrol_remark": "巡修：触点四组已换，后场漏风待复查。",
+      "巡修备注": "巡修：触点四组已换，后场漏风待复查。",
+      "organ": {
+        "organ_id": "ORG-17",
+        "label": "橡山礼堂管风琴"
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "visit_id": "W-1138",
+      "organ_id": "ORG-22",
+      "service_day": "2026-11-15",
+      "patrol_remark": "北侧音管偏低，复测需搭架；备注含\t制表符与首尾空格。 ",
+      "巡修备注": "北侧音管偏低，复测需搭架；备注含\t制表符与首尾空格。 ",
+      "organ": {
+        "organ_id": "ORG-22",
+        "label": "澄木教学厅管风琴"
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "visit_id": "W-1147",
+      "organ_id": "ORG-22",
+      "service_day": "2026-11-20",
+      "patrol_remark": "新厅首次巡修，稳压观察。",
+      "巡修备注": "新厅首次巡修，稳压观察。",
+      "organ": {
+        "organ_id": "ORG-22",
+        "label": "澄木教学厅管风琴"
+      },
+      "restoration_status": "restored"
+    }
+  ],
+  "visits": [
+    {
+      "visit_id": "W-1131",
+      "organ_id": "ORG-17",
+      "service_day": "2026-11-10",
+      "patrol_remark": "巡修：触点四组已换，后场漏风待复查。",
+      "巡修备注": "巡修：触点四组已换，后场漏风待复查。",
+      "organ": {
+        "organ_id": "ORG-17",
+        "label": "橡山礼堂管风琴"
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "visit_id": "W-1138",
+      "organ_id": "ORG-22",
+      "service_day": "2026-11-15",
+      "patrol_remark": "北侧音管偏低，复测需搭架；备注含\t制表符与首尾空格。 ",
+      "巡修备注": "北侧音管偏低，复测需搭架；备注含\t制表符与首尾空格。 ",
+      "organ": {
+        "organ_id": "ORG-22",
+        "label": "澄木教学厅管风琴"
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "visit_id": "W-1147",
+      "organ_id": "ORG-22",
+      "service_day": "2026-11-20",
+      "patrol_remark": "新厅首次巡修，稳压观察。",
+      "巡修备注": "新厅首次巡修，稳压观察。",
+      "organ": {
+        "organ_id": "ORG-22",
+        "label": "澄木教学厅管风琴"
+      },
+      "restoration_status": "restored"
+    }
+  ],
+  "restored_readings": [
+    {
+      "reading_id": "D-2",
+      "visit_id": "W-1131",
+      "detail": "主音栓调为 441 Hz",
+      "wind_pressure_pa": null,
+      "pressure_pa": null,
+      "restoration_status": "restored"
+    },
+    {
+      "reading_id": "D-3",
+      "visit_id": "W-1131",
+      "detail": "更换演奏台触点\t四组",
+      "wind_pressure_pa": null,
+      "pressure_pa": null,
+      "restoration_status": "restored"
+    },
+    {
+      "reading_id": "D-6",
+      "visit_id": "W-1131",
+      "detail": "主管静压 1.20 kPa，稳定",
+      "pressure_reading": "1200",
+      "pressure_unit": "Pa",
+      "inspector": "yangfan",
+      "pressure_reading_text": "1.20",
+      "pressure_unit_raw": "kPa",
+      "wind_pressure_pa": 1200.0,
+      "pressure_pa": 1200.0,
+      "wind_pressure_pa_exact": "1200",
+      "wind_pressure_pa_preserved": 1200.0,
+      "wind_pressure_pa_sigfig": 1200.0,
+      "provenance": {
+        "raw_reading": "1.20",
+        "raw_unit": "kPa",
+        "unit_key": "kpa",
+        "factor_to_pa": "1000",
+        "pa_exact": "1200",
+        "decimal_places": 2,
+        "significant_digits": 3,
+        "resolution_pa": "10",
+        "pa_preserved": 1200.0,
+        "pa_significant": 1200.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": {
+          "matched": true,
+          "pa_a": "1200",
+          "pa_b": "1200",
+          "difference_pa": "0",
+          "tolerance_pa": "5.0000012"
+        }
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "reading_id": "D-4",
+      "visit_id": "W-1138",
+      "detail": "压力读数 78 mmH₂O",
+      "pressure_reading": "765",
+      "pressure_unit": "Pa",
+      "inspector": "yangfan",
+      "pressure_reading_text": "78",
+      "pressure_unit_raw": "mmH₂O",
+      "wind_pressure_pa": 764.9187,
+      "pressure_pa": 764.9187,
+      "wind_pressure_pa_exact": "764.9187",
+      "wind_pressure_pa_preserved": 765.0,
+      "wind_pressure_pa_sigfig": 760.0,
+      "provenance": {
+        "raw_reading": "78",
+        "raw_unit": "mmH₂O",
+        "unit_key": "mmh2o",
+        "factor_to_pa": "9.80665",
+        "pa_exact": "764.9187",
+        "decimal_places": 0,
+        "significant_digits": 2,
+        "resolution_pa": "9.80665",
+        "pa_preserved": 765.0,
+        "pa_significant": 760.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": {
+          "matched": true,
+          "pa_a": "764.9187",
+          "pa_b": "765",
+          "difference_pa": "0.0813",
+          "tolerance_pa": "4.903325765"
+        }
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "reading_id": "D-10",
+      "visit_id": "W-1147",
+      "detail": "风箱余压 2.5 hPa",
+      "pressure_reading_text": "2.5",
+      "pressure_unit_raw": "hPa",
+      "pressure_unit": "Pa",
+      "wind_pressure_pa": 250.0,
+      "pressure_pa": 250.0,
+      "wind_pressure_pa_exact": "250",
+      "wind_pressure_pa_preserved": 250.0,
+      "wind_pressure_pa_sigfig": 250.0,
+      "provenance": {
+        "raw_reading": "2.5",
+        "raw_unit": "hPa",
+        "unit_key": "hpa",
+        "factor_to_pa": "100",
+        "pa_exact": "250",
+        "decimal_places": 1,
+        "significant_digits": 2,
+        "resolution_pa": "10",
+        "pa_preserved": 250.0,
+        "pa_significant": 250.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": null
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "reading_id": "D-11",
+      "visit_id": "W-1147",
+      "detail": "复检风压 0.500 kPa",
+      "pressure_reading_text": "0.500",
+      "pressure_unit_raw": "kPa",
+      "pressure_unit": "Pa",
+      "wind_pressure_pa": 500.0,
+      "pressure_pa": 500.0,
+      "wind_pressure_pa_exact": "500",
+      "wind_pressure_pa_preserved": 500.0,
+      "wind_pressure_pa_sigfig": 500.0,
+      "provenance": {
+        "raw_reading": "0.500",
+        "raw_unit": "kPa",
+        "unit_key": "kpa",
+        "factor_to_pa": "1000",
+        "pa_exact": "500",
+        "decimal_places": 3,
+        "significant_digits": 3,
+        "resolution_pa": "1",
+        "pa_preserved": 500.0,
+        "pa_significant": 500.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": null
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "reading_id": "D-12",
+      "visit_id": "W-1147",
+      "pressure_reading": "60",
+      "pressure_unit": "Pa",
+      "inspector": "new-volume",
+      "detail": "",
+      "pressure_reading_text": "60",
+      "pressure_unit_raw": "Pa",
+      "wind_pressure_pa": 60.0,
+      "pressure_pa": 60.0,
+      "wind_pressure_pa_exact": "60",
+      "wind_pressure_pa_preserved": 60.0,
+      "wind_pressure_pa_sigfig": 60.0,
+      "provenance": {
+        "raw_reading": "60",
+        "raw_unit": "Pa",
+        "unit_key": "pa",
+        "factor_to_pa": "1",
+        "pa_exact": "60",
+        "decimal_places": 0,
+        "significant_digits": 2,
+        "resolution_pa": "1",
+        "pa_preserved": 60.0,
+        "pa_significant": 60.0,
+        "origin": "new_columns",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": null
+      },
+      "restoration_status": "restored"
+    }
+  ],
+  "readings": [
+    {
+      "reading_id": "D-2",
+      "visit_id": "W-1131",
+      "detail": "主音栓调为 441 Hz",
+      "wind_pressure_pa": null,
+      "pressure_pa": null,
+      "restoration_status": "restored"
+    },
+    {
+      "reading_id": "D-3",
+      "visit_id": "W-1131",
+      "detail": "更换演奏台触点\t四组",
+      "wind_pressure_pa": null,
+      "pressure_pa": null,
+      "restoration_status": "restored"
+    },
+    {
+      "reading_id": "D-6",
+      "visit_id": "W-1131",
+      "detail": "主管静压 1.20 kPa，稳定",
+      "pressure_reading": "1200",
+      "pressure_unit": "Pa",
+      "inspector": "yangfan",
+      "pressure_reading_text": "1.20",
+      "pressure_unit_raw": "kPa",
+      "wind_pressure_pa": 1200.0,
+      "pressure_pa": 1200.0,
+      "wind_pressure_pa_exact": "1200",
+      "wind_pressure_pa_preserved": 1200.0,
+      "wind_pressure_pa_sigfig": 1200.0,
+      "provenance": {
+        "raw_reading": "1.20",
+        "raw_unit": "kPa",
+        "unit_key": "kpa",
+        "factor_to_pa": "1000",
+        "pa_exact": "1200",
+        "decimal_places": 2,
+        "significant_digits": 3,
+        "resolution_pa": "10",
+        "pa_preserved": 1200.0,
+        "pa_significant": 1200.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": {
+          "matched": true,
+          "pa_a": "1200",
+          "pa_b": "1200",
+          "difference_pa": "0",
+          "tolerance_pa": "5.0000012"
+        }
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "reading_id": "D-4",
+      "visit_id": "W-1138",
+      "detail": "压力读数 78 mmH₂O",
+      "pressure_reading": "765",
+      "pressure_unit": "Pa",
+      "inspector": "yangfan",
+      "pressure_reading_text": "78",
+      "pressure_unit_raw": "mmH₂O",
+      "wind_pressure_pa": 764.9187,
+      "pressure_pa": 764.9187,
+      "wind_pressure_pa_exact": "764.9187",
+      "wind_pressure_pa_preserved": 765.0,
+      "wind_pressure_pa_sigfig": 760.0,
+      "provenance": {
+        "raw_reading": "78",
+        "raw_unit": "mmH₂O",
+        "unit_key": "mmh2o",
+        "factor_to_pa": "9.80665",
+        "pa_exact": "764.9187",
+        "decimal_places": 0,
+        "significant_digits": 2,
+        "resolution_pa": "9.80665",
+        "pa_preserved": 765.0,
+        "pa_significant": 760.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": {
+          "matched": true,
+          "pa_a": "764.9187",
+          "pa_b": "765",
+          "difference_pa": "0.0813",
+          "tolerance_pa": "4.903325765"
+        }
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "reading_id": "D-10",
+      "visit_id": "W-1147",
+      "detail": "风箱余压 2.5 hPa",
+      "pressure_reading_text": "2.5",
+      "pressure_unit_raw": "hPa",
+      "pressure_unit": "Pa",
+      "wind_pressure_pa": 250.0,
+      "pressure_pa": 250.0,
+      "wind_pressure_pa_exact": "250",
+      "wind_pressure_pa_preserved": 250.0,
+      "wind_pressure_pa_sigfig": 250.0,
+      "provenance": {
+        "raw_reading": "2.5",
+        "raw_unit": "hPa",
+        "unit_key": "hpa",
+        "factor_to_pa": "100",
+        "pa_exact": "250",
+        "decimal_places": 1,
+        "significant_digits": 2,
+        "resolution_pa": "10",
+        "pa_preserved": 250.0,
+        "pa_significant": 250.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": null
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "reading_id": "D-11",
+      "visit_id": "W-1147",
+      "detail": "复检风压 0.500 kPa",
+      "pressure_reading_text": "0.500",
+      "pressure_unit_raw": "kPa",
+      "pressure_unit": "Pa",
+      "wind_pressure_pa": 500.0,
+      "pressure_pa": 500.0,
+      "wind_pressure_pa_exact": "500",
+      "wind_pressure_pa_preserved": 500.0,
+      "wind_pressure_pa_sigfig": 500.0,
+      "provenance": {
+        "raw_reading": "0.500",
+        "raw_unit": "kPa",
+        "unit_key": "kpa",
+        "factor_to_pa": "1000",
+        "pa_exact": "500",
+        "decimal_places": 3,
+        "significant_digits": 3,
+        "resolution_pa": "1",
+        "pa_preserved": 500.0,
+        "pa_significant": 500.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": null
+      },
+      "restoration_status": "restored"
+    },
+    {
+      "reading_id": "D-12",
+      "visit_id": "W-1147",
+      "pressure_reading": "60",
+      "pressure_unit": "Pa",
+      "inspector": "new-volume",
+      "detail": "",
+      "pressure_reading_text": "60",
+      "pressure_unit_raw": "Pa",
+      "wind_pressure_pa": 60.0,
+      "pressure_pa": 60.0,
+      "wind_pressure_pa_exact": "60",
+      "wind_pressure_pa_preserved": 60.0,
+      "wind_pressure_pa_sigfig": 60.0,
+      "provenance": {
+        "raw_reading": "60",
+        "raw_unit": "Pa",
+        "unit_key": "pa",
+        "factor_to_pa": "1",
+        "pa_exact": "60",
+        "decimal_places": 0,
+        "significant_digits": 2,
+        "resolution_pa": "1",
+        "pa_preserved": 60.0,
+        "pa_significant": 60.0,
+        "origin": "new_columns",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": null
+      },
+      "restoration_status": "restored"
+    }
+  ],
+  "quarantined_orders": [
+    {
+      "visit_id": "W-1126",
+      "order_id": "W-1126",
+      "reason_codes": [
+        "unit_undetermined"
+      ],
+      "issues": [
+        {
+          "code": "unit_undetermined",
+          "detail_code": "not_pressure_unit",
+          "reading_id": "D-8",
+          "message": "标注为风压，但单位 '格' 不是可换算的压力单位"
+        }
+      ],
+      "order": {
+        "visit_id": "W-1126",
+        "organ_id": "ORG-17",
+        "service_day": "2026-11-02",
+        "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+        "巡修备注": "低音风箱补胶后观察；防潮管常开。",
+        "organ": {
+          "organ_id": "ORG-17",
+          "label": "橡山礼堂管风琴"
+        }
+      },
+      "visit": {
+        "visit_id": "W-1126",
+        "organ_id": "ORG-17",
+        "service_day": "2026-11-02",
+        "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+        "巡修备注": "低音风箱补胶后观察；防潮管常开。",
+        "organ": {
+          "organ_id": "ORG-17",
+          "label": "橡山礼堂管风琴"
+        }
+      },
+      "readings": [
+        {
+          "reading_id": "D-1",
+          "visit_id": "W-1126",
+          "detail": "低音风箱补胶\n连续试吹十分钟",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        },
+        {
+          "reading_id": "D-8",
+          "visit_id": "W-1126",
+          "detail": "压力读数 6 格，指针反应迟滞",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        }
+      ],
+      "reading_ids": [
+        "D-1",
+        "D-8"
+      ],
+      "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+      "scope": "whole_repair_order"
+    },
+    {
+      "visit_id": "W-1142",
+      "order_id": "W-1142",
+      "reason_codes": [
+        "readings_mismatch"
+      ],
+      "issues": [
+        {
+          "code": "readings_mismatch",
+          "reading_id": "D-9",
+          "message": "两种写法换算后对不上：原文 784.532 Pa vs 新表 900 Pa（差 115.468 Pa，容差 5.0000009 Pa）",
+          "comparison": {
+            "matched": false,
+            "pa_a": "784.532",
+            "pa_b": "900",
+            "difference_pa": "115.468",
+            "tolerance_pa": "5.0000009"
+          }
+        }
+      ],
+      "order": {
+        "visit_id": "W-1142",
+        "organ_id": "ORG-31",
+        "service_day": "2026-11-18",
+        "patrol_remark": "三号配重松脱，另核风压。",
+        "巡修备注": "三号配重松脱，另核风压。",
+        "organ": {
+          "organ_id": "ORG-31",
+          "label": "青松排练厅管风琴"
+        }
+      },
+      "visit": {
+        "visit_id": "W-1142",
+        "organ_id": "ORG-31",
+        "service_day": "2026-11-18",
+        "patrol_remark": "三号配重松脱，另核风压。",
+        "巡修备注": "三号配重松脱，另核风压。",
+        "organ": {
+          "organ_id": "ORG-31",
+          "label": "青松排练厅管风琴"
+        }
+      },
+      "readings": [
+        {
+          "reading_id": "D-5",
+          "visit_id": "W-1142",
+          "detail": "三号配重松脱",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        },
+        {
+          "reading_id": "D-9",
+          "visit_id": "W-1142",
+          "detail": "风压 80 mmH₂O",
+          "pressure_reading": "0.90",
+          "pressure_unit": "kPa",
+          "inspector": "yangfan",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        }
+      ],
+      "reading_ids": [
+        "D-5",
+        "D-9"
+      ],
+      "patrol_remark": "三号配重松脱，另核风压。",
+      "scope": "whole_repair_order"
+    }
+  ],
+  "quarantined": [
+    {
+      "visit_id": "W-1126",
+      "order_id": "W-1126",
+      "reason_codes": [
+        "unit_undetermined"
+      ],
+      "issues": [
+        {
+          "code": "unit_undetermined",
+          "detail_code": "not_pressure_unit",
+          "reading_id": "D-8",
+          "message": "标注为风压，但单位 '格' 不是可换算的压力单位"
+        }
+      ],
+      "order": {
+        "visit_id": "W-1126",
+        "organ_id": "ORG-17",
+        "service_day": "2026-11-02",
+        "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+        "巡修备注": "低音风箱补胶后观察；防潮管常开。",
+        "organ": {
+          "organ_id": "ORG-17",
+          "label": "橡山礼堂管风琴"
+        }
+      },
+      "visit": {
+        "visit_id": "W-1126",
+        "organ_id": "ORG-17",
+        "service_day": "2026-11-02",
+        "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+        "巡修备注": "低音风箱补胶后观察；防潮管常开。",
+        "organ": {
+          "organ_id": "ORG-17",
+          "label": "橡山礼堂管风琴"
+        }
+      },
+      "readings": [
+        {
+          "reading_id": "D-1",
+          "visit_id": "W-1126",
+          "detail": "低音风箱补胶\n连续试吹十分钟",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        },
+        {
+          "reading_id": "D-8",
+          "visit_id": "W-1126",
+          "detail": "压力读数 6 格，指针反应迟滞",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        }
+      ],
+      "reading_ids": [
+        "D-1",
+        "D-8"
+      ],
+      "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+      "scope": "whole_repair_order"
+    },
+    {
+      "visit_id": "W-1142",
+      "order_id": "W-1142",
+      "reason_codes": [
+        "readings_mismatch"
+      ],
+      "issues": [
+        {
+          "code": "readings_mismatch",
+          "reading_id": "D-9",
+          "message": "两种写法换算后对不上：原文 784.532 Pa vs 新表 900 Pa（差 115.468 Pa，容差 5.0000009 Pa）",
+          "comparison": {
+            "matched": false,
+            "pa_a": "784.532",
+            "pa_b": "900",
+            "difference_pa": "115.468",
+            "tolerance_pa": "5.0000009"
+          }
+        }
+      ],
+      "order": {
+        "visit_id": "W-1142",
+        "organ_id": "ORG-31",
+        "service_day": "2026-11-18",
+        "patrol_remark": "三号配重松脱，另核风压。",
+        "巡修备注": "三号配重松脱，另核风压。",
+        "organ": {
+          "organ_id": "ORG-31",
+          "label": "青松排练厅管风琴"
+        }
+      },
+      "visit": {
+        "visit_id": "W-1142",
+        "organ_id": "ORG-31",
+        "service_day": "2026-11-18",
+        "patrol_remark": "三号配重松脱，另核风压。",
+        "巡修备注": "三号配重松脱，另核风压。",
+        "organ": {
+          "organ_id": "ORG-31",
+          "label": "青松排练厅管风琴"
+        }
+      },
+      "readings": [
+        {
+          "reading_id": "D-5",
+          "visit_id": "W-1142",
+          "detail": "三号配重松脱",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        },
+        {
+          "reading_id": "D-9",
+          "visit_id": "W-1142",
+          "detail": "风压 80 mmH₂O",
+          "pressure_reading": "0.90",
+          "pressure_unit": "kPa",
+          "inspector": "yangfan",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        }
+      ],
+      "reading_ids": [
+        "D-5",
+        "D-9"
+      ],
+      "patrol_remark": "三号配重松脱，另核风压。",
+      "scope": "whole_repair_order"
+    }
+  ],
+  "isolated_orders": [
+    {
+      "visit_id": "W-1126",
+      "order_id": "W-1126",
+      "reason_codes": [
+        "unit_undetermined"
+      ],
+      "issues": [
+        {
+          "code": "unit_undetermined",
+          "detail_code": "not_pressure_unit",
+          "reading_id": "D-8",
+          "message": "标注为风压，但单位 '格' 不是可换算的压力单位"
+        }
+      ],
+      "order": {
+        "visit_id": "W-1126",
+        "organ_id": "ORG-17",
+        "service_day": "2026-11-02",
+        "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+        "巡修备注": "低音风箱补胶后观察；防潮管常开。",
+        "organ": {
+          "organ_id": "ORG-17",
+          "label": "橡山礼堂管风琴"
+        }
+      },
+      "visit": {
+        "visit_id": "W-1126",
+        "organ_id": "ORG-17",
+        "service_day": "2026-11-02",
+        "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+        "巡修备注": "低音风箱补胶后观察；防潮管常开。",
+        "organ": {
+          "organ_id": "ORG-17",
+          "label": "橡山礼堂管风琴"
+        }
+      },
+      "readings": [
+        {
+          "reading_id": "D-1",
+          "visit_id": "W-1126",
+          "detail": "低音风箱补胶\n连续试吹十分钟",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        },
+        {
+          "reading_id": "D-8",
+          "visit_id": "W-1126",
+          "detail": "压力读数 6 格，指针反应迟滞",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        }
+      ],
+      "reading_ids": [
+        "D-1",
+        "D-8"
+      ],
+      "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+      "scope": "whole_repair_order"
+    },
+    {
+      "visit_id": "W-1142",
+      "order_id": "W-1142",
+      "reason_codes": [
+        "readings_mismatch"
+      ],
+      "issues": [
+        {
+          "code": "readings_mismatch",
+          "reading_id": "D-9",
+          "message": "两种写法换算后对不上：原文 784.532 Pa vs 新表 900 Pa（差 115.468 Pa，容差 5.0000009 Pa）",
+          "comparison": {
+            "matched": false,
+            "pa_a": "784.532",
+            "pa_b": "900",
+            "difference_pa": "115.468",
+            "tolerance_pa": "5.0000009"
+          }
+        }
+      ],
+      "order": {
+        "visit_id": "W-1142",
+        "organ_id": "ORG-31",
+        "service_day": "2026-11-18",
+        "patrol_remark": "三号配重松脱，另核风压。",
+        "巡修备注": "三号配重松脱，另核风压。",
+        "organ": {
+          "organ_id": "ORG-31",
+          "label": "青松排练厅管风琴"
+        }
+      },
+      "visit": {
+        "visit_id": "W-1142",
+        "organ_id": "ORG-31",
+        "service_day": "2026-11-18",
+        "patrol_remark": "三号配重松脱，另核风压。",
+        "巡修备注": "三号配重松脱，另核风压。",
+        "organ": {
+          "organ_id": "ORG-31",
+          "label": "青松排练厅管风琴"
+        }
+      },
+      "readings": [
+        {
+          "reading_id": "D-5",
+          "visit_id": "W-1142",
+          "detail": "三号配重松脱",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        },
+        {
+          "reading_id": "D-9",
+          "visit_id": "W-1142",
+          "detail": "风压 80 mmH₂O",
+          "pressure_reading": "0.90",
+          "pressure_unit": "kPa",
+          "inspector": "yangfan",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        }
+      ],
+      "reading_ids": [
+        "D-5",
+        "D-9"
+      ],
+      "patrol_remark": "三号配重松脱，另核风压。",
+      "scope": "whole_repair_order"
+    }
+  ],
+  "quarantine": [
+    {
+      "visit_id": "W-1126",
+      "order_id": "W-1126",
+      "reason_codes": [
+        "unit_undetermined"
+      ],
+      "issues": [
+        {
+          "code": "unit_undetermined",
+          "detail_code": "not_pressure_unit",
+          "reading_id": "D-8",
+          "message": "标注为风压，但单位 '格' 不是可换算的压力单位"
+        }
+      ],
+      "order": {
+        "visit_id": "W-1126",
+        "organ_id": "ORG-17",
+        "service_day": "2026-11-02",
+        "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+        "巡修备注": "低音风箱补胶后观察；防潮管常开。",
+        "organ": {
+          "organ_id": "ORG-17",
+          "label": "橡山礼堂管风琴"
+        }
+      },
+      "visit": {
+        "visit_id": "W-1126",
+        "organ_id": "ORG-17",
+        "service_day": "2026-11-02",
+        "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+        "巡修备注": "低音风箱补胶后观察；防潮管常开。",
+        "organ": {
+          "organ_id": "ORG-17",
+          "label": "橡山礼堂管风琴"
+        }
+      },
+      "readings": [
+        {
+          "reading_id": "D-1",
+          "visit_id": "W-1126",
+          "detail": "低音风箱补胶\n连续试吹十分钟",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        },
+        {
+          "reading_id": "D-8",
+          "visit_id": "W-1126",
+          "detail": "压力读数 6 格，指针反应迟滞",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        }
+      ],
+      "reading_ids": [
+        "D-1",
+        "D-8"
+      ],
+      "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+      "scope": "whole_repair_order"
+    },
+    {
+      "visit_id": "W-1142",
+      "order_id": "W-1142",
+      "reason_codes": [
+        "readings_mismatch"
+      ],
+      "issues": [
+        {
+          "code": "readings_mismatch",
+          "reading_id": "D-9",
+          "message": "两种写法换算后对不上：原文 784.532 Pa vs 新表 900 Pa（差 115.468 Pa，容差 5.0000009 Pa）",
+          "comparison": {
+            "matched": false,
+            "pa_a": "784.532",
+            "pa_b": "900",
+            "difference_pa": "115.468",
+            "tolerance_pa": "5.0000009"
+          }
+        }
+      ],
+      "order": {
+        "visit_id": "W-1142",
+        "organ_id": "ORG-31",
+        "service_day": "2026-11-18",
+        "patrol_remark": "三号配重松脱，另核风压。",
+        "巡修备注": "三号配重松脱，另核风压。",
+        "organ": {
+          "organ_id": "ORG-31",
+          "label": "青松排练厅管风琴"
+        }
+      },
+      "visit": {
+        "visit_id": "W-1142",
+        "organ_id": "ORG-31",
+        "service_day": "2026-11-18",
+        "patrol_remark": "三号配重松脱，另核风压。",
+        "巡修备注": "三号配重松脱，另核风压。",
+        "organ": {
+          "organ_id": "ORG-31",
+          "label": "青松排练厅管风琴"
+        }
+      },
+      "readings": [
+        {
+          "reading_id": "D-5",
+          "visit_id": "W-1142",
+          "detail": "三号配重松脱",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        },
+        {
+          "reading_id": "D-9",
+          "visit_id": "W-1142",
+          "detail": "风压 80 mmH₂O",
+          "pressure_reading": "0.90",
+          "pressure_unit": "kPa",
+          "inspector": "yangfan",
+          "wind_pressure_pa": null,
+          "pressure_pa": null
+        }
+      ],
+      "reading_ids": [
+        "D-5",
+        "D-9"
+      ],
+      "patrol_remark": "三号配重松脱，另核风压。",
+      "scope": "whole_repair_order"
+    }
+  ],
+  "quarantined_order_ids": [
+    "W-1126",
+    "W-1142"
+  ],
+  "trace": [
+    {
+      "reading_id": "D-1",
+      "visit_id": "W-1126",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "低音风箱补胶\n连续试吹十分钟",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      }
+    },
+    {
+      "reading_id": "D-8",
+      "visit_id": "W-1126",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "压力读数 6 格，指针反应迟滞",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      }
+    },
+    {
+      "reading_id": "D-2",
+      "visit_id": "W-1131",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "主音栓调为 441 Hz",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      }
+    },
+    {
+      "reading_id": "D-3",
+      "visit_id": "W-1131",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "更换演奏台触点\t四组",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      }
+    },
+    {
+      "reading_id": "D-6",
+      "visit_id": "W-1131",
+      "has_old_text": true,
+      "dual_write": true,
+      "cross_check": {
+        "matched": true,
+        "pa_a": "1200",
+        "pa_b": "1200",
+        "difference_pa": "0",
+        "tolerance_pa": "5.0000012"
+      },
+      "source": {
+        "field": "detail",
+        "text": "主管静压 1.20 kPa，稳定",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      },
+      "raw_reading": "1.20",
+      "raw_unit": "kPa",
+      "factor_to_pa": "1000",
+      "converted_pa": "1200",
+      "recorded_pa": 1200.0,
+      "pa_preserved": 1200.0,
+      "pa_significant": 1200.0,
+      "provenance": {
+        "raw_reading": "1.20",
+        "raw_unit": "kPa",
+        "unit_key": "kpa",
+        "factor_to_pa": "1000",
+        "pa_exact": "1200",
+        "decimal_places": 2,
+        "significant_digits": 3,
+        "resolution_pa": "10",
+        "pa_preserved": 1200.0,
+        "pa_significant": 1200.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": {
+          "matched": true,
+          "pa_a": "1200",
+          "pa_b": "1200",
+          "difference_pa": "0",
+          "tolerance_pa": "5.0000012"
+        }
+      }
+    },
+    {
+      "reading_id": "D-4",
+      "visit_id": "W-1138",
+      "has_old_text": true,
+      "dual_write": true,
+      "cross_check": {
+        "matched": true,
+        "pa_a": "764.9187",
+        "pa_b": "765",
+        "difference_pa": "0.0813",
+        "tolerance_pa": "4.903325765"
+      },
+      "source": {
+        "field": "detail",
+        "text": "压力读数 78 mmH₂O",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      },
+      "raw_reading": "78",
+      "raw_unit": "mmH₂O",
+      "factor_to_pa": "9.80665",
+      "converted_pa": "764.9187",
+      "recorded_pa": 764.9187,
+      "pa_preserved": 765.0,
+      "pa_significant": 760.0,
+      "provenance": {
+        "raw_reading": "78",
+        "raw_unit": "mmH₂O",
+        "unit_key": "mmh2o",
+        "factor_to_pa": "9.80665",
+        "pa_exact": "764.9187",
+        "decimal_places": 0,
+        "significant_digits": 2,
+        "resolution_pa": "9.80665",
+        "pa_preserved": 765.0,
+        "pa_significant": 760.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": {
+          "matched": true,
+          "pa_a": "764.9187",
+          "pa_b": "765",
+          "difference_pa": "0.0813",
+          "tolerance_pa": "4.903325765"
+        }
+      }
+    },
+    {
+      "reading_id": "D-5",
+      "visit_id": "W-1142",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "三号配重松脱",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      }
+    },
+    {
+      "reading_id": "D-9",
+      "visit_id": "W-1142",
+      "has_old_text": true,
+      "dual_write": true,
+      "cross_check": {
+        "matched": false,
+        "pa_a": "784.532",
+        "pa_b": "900",
+        "difference_pa": "115.468",
+        "tolerance_pa": "5.0000009"
+      },
+      "source": {
+        "field": "detail",
+        "text": "风压 80 mmH₂O",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      },
+      "raw_reading": "80",
+      "raw_unit": "mmH₂O",
+      "factor_to_pa": "9.80665",
+      "converted_pa": "784.532",
+      "recorded_pa": 784.532,
+      "pa_preserved": 785.0,
+      "pa_significant": 780.0,
+      "provenance": {
+        "raw_reading": "80",
+        "raw_unit": "mmH₂O",
+        "unit_key": "mmh2o",
+        "factor_to_pa": "9.80665",
+        "pa_exact": "784.532",
+        "decimal_places": 0,
+        "significant_digits": 2,
+        "resolution_pa": "9.80665",
+        "pa_preserved": 785.0,
+        "pa_significant": 780.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": {
+          "matched": false,
+          "pa_a": "784.532",
+          "pa_b": "900",
+          "difference_pa": "115.468",
+          "tolerance_pa": "5.0000009"
+        }
+      }
+    },
+    {
+      "reading_id": "D-10",
+      "visit_id": "W-1147",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "风箱余压 2.5 hPa",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      },
+      "raw_reading": "2.5",
+      "raw_unit": "hPa",
+      "factor_to_pa": "100",
+      "converted_pa": "250",
+      "recorded_pa": 250.0,
+      "pa_preserved": 250.0,
+      "pa_significant": 250.0,
+      "provenance": {
+        "raw_reading": "2.5",
+        "raw_unit": "hPa",
+        "unit_key": "hpa",
+        "factor_to_pa": "100",
+        "pa_exact": "250",
+        "decimal_places": 1,
+        "significant_digits": 2,
+        "resolution_pa": "10",
+        "pa_preserved": 250.0,
+        "pa_significant": 250.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": null
+      }
+    },
+    {
+      "reading_id": "D-11",
+      "visit_id": "W-1147",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "复检风压 0.500 kPa",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      },
+      "raw_reading": "0.500",
+      "raw_unit": "kPa",
+      "factor_to_pa": "1000",
+      "converted_pa": "500",
+      "recorded_pa": 500.0,
+      "pa_preserved": 500.0,
+      "pa_significant": 500.0,
+      "provenance": {
+        "raw_reading": "0.500",
+        "raw_unit": "kPa",
+        "unit_key": "kpa",
+        "factor_to_pa": "1000",
+        "pa_exact": "500",
+        "decimal_places": 3,
+        "significant_digits": 3,
+        "resolution_pa": "1",
+        "pa_preserved": 500.0,
+        "pa_significant": 500.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": null
+      }
+    },
+    {
+      "reading_id": "D-12",
+      "visit_id": "W-1147",
+      "has_old_text": false,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": null,
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      },
+      "raw_reading": "60",
+      "raw_unit": "Pa",
+      "factor_to_pa": "1",
+      "converted_pa": "60",
+      "recorded_pa": 60.0,
+      "pa_preserved": 60.0,
+      "pa_significant": 60.0,
+      "provenance": {
+        "raw_reading": "60",
+        "raw_unit": "Pa",
+        "unit_key": "pa",
+        "factor_to_pa": "1",
+        "pa_exact": "60",
+        "decimal_places": 0,
+        "significant_digits": 2,
+        "resolution_pa": "1",
+        "pa_preserved": 60.0,
+        "pa_significant": 60.0,
+        "origin": "new_columns",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": null
+      }
+    }
+  ],
+  "traceability": [
+    {
+      "reading_id": "D-1",
+      "visit_id": "W-1126",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "低音风箱补胶\n连续试吹十分钟",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      }
+    },
+    {
+      "reading_id": "D-8",
+      "visit_id": "W-1126",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "压力读数 6 格，指针反应迟滞",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      }
+    },
+    {
+      "reading_id": "D-2",
+      "visit_id": "W-1131",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "主音栓调为 441 Hz",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      }
+    },
+    {
+      "reading_id": "D-3",
+      "visit_id": "W-1131",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "更换演奏台触点\t四组",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      }
+    },
+    {
+      "reading_id": "D-6",
+      "visit_id": "W-1131",
+      "has_old_text": true,
+      "dual_write": true,
+      "cross_check": {
+        "matched": true,
+        "pa_a": "1200",
+        "pa_b": "1200",
+        "difference_pa": "0",
+        "tolerance_pa": "5.0000012"
+      },
+      "source": {
+        "field": "detail",
+        "text": "主管静压 1.20 kPa，稳定",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      },
+      "raw_reading": "1.20",
+      "raw_unit": "kPa",
+      "factor_to_pa": "1000",
+      "converted_pa": "1200",
+      "recorded_pa": 1200.0,
+      "pa_preserved": 1200.0,
+      "pa_significant": 1200.0,
+      "provenance": {
+        "raw_reading": "1.20",
+        "raw_unit": "kPa",
+        "unit_key": "kpa",
+        "factor_to_pa": "1000",
+        "pa_exact": "1200",
+        "decimal_places": 2,
+        "significant_digits": 3,
+        "resolution_pa": "10",
+        "pa_preserved": 1200.0,
+        "pa_significant": 1200.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": {
+          "matched": true,
+          "pa_a": "1200",
+          "pa_b": "1200",
+          "difference_pa": "0",
+          "tolerance_pa": "5.0000012"
+        }
+      }
+    },
+    {
+      "reading_id": "D-4",
+      "visit_id": "W-1138",
+      "has_old_text": true,
+      "dual_write": true,
+      "cross_check": {
+        "matched": true,
+        "pa_a": "764.9187",
+        "pa_b": "765",
+        "difference_pa": "0.0813",
+        "tolerance_pa": "4.903325765"
+      },
+      "source": {
+        "field": "detail",
+        "text": "压力读数 78 mmH₂O",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      },
+      "raw_reading": "78",
+      "raw_unit": "mmH₂O",
+      "factor_to_pa": "9.80665",
+      "converted_pa": "764.9187",
+      "recorded_pa": 764.9187,
+      "pa_preserved": 765.0,
+      "pa_significant": 760.0,
+      "provenance": {
+        "raw_reading": "78",
+        "raw_unit": "mmH₂O",
+        "unit_key": "mmh2o",
+        "factor_to_pa": "9.80665",
+        "pa_exact": "764.9187",
+        "decimal_places": 0,
+        "significant_digits": 2,
+        "resolution_pa": "9.80665",
+        "pa_preserved": 765.0,
+        "pa_significant": 760.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": {
+          "matched": true,
+          "pa_a": "764.9187",
+          "pa_b": "765",
+          "difference_pa": "0.0813",
+          "tolerance_pa": "4.903325765"
+        }
+      }
+    },
+    {
+      "reading_id": "D-5",
+      "visit_id": "W-1142",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "三号配重松脱",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      }
+    },
+    {
+      "reading_id": "D-9",
+      "visit_id": "W-1142",
+      "has_old_text": true,
+      "dual_write": true,
+      "cross_check": {
+        "matched": false,
+        "pa_a": "784.532",
+        "pa_b": "900",
+        "difference_pa": "115.468",
+        "tolerance_pa": "5.0000009"
+      },
+      "source": {
+        "field": "detail",
+        "text": "风压 80 mmH₂O",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      },
+      "raw_reading": "80",
+      "raw_unit": "mmH₂O",
+      "factor_to_pa": "9.80665",
+      "converted_pa": "784.532",
+      "recorded_pa": 784.532,
+      "pa_preserved": 785.0,
+      "pa_significant": 780.0,
+      "provenance": {
+        "raw_reading": "80",
+        "raw_unit": "mmH₂O",
+        "unit_key": "mmh2o",
+        "factor_to_pa": "9.80665",
+        "pa_exact": "784.532",
+        "decimal_places": 0,
+        "significant_digits": 2,
+        "resolution_pa": "9.80665",
+        "pa_preserved": 785.0,
+        "pa_significant": 780.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": {
+          "matched": false,
+          "pa_a": "784.532",
+          "pa_b": "900",
+          "difference_pa": "115.468",
+          "tolerance_pa": "5.0000009"
+        }
+      }
+    },
+    {
+      "reading_id": "D-10",
+      "visit_id": "W-1147",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "风箱余压 2.5 hPa",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      },
+      "raw_reading": "2.5",
+      "raw_unit": "hPa",
+      "factor_to_pa": "100",
+      "converted_pa": "250",
+      "recorded_pa": 250.0,
+      "pa_preserved": 250.0,
+      "pa_significant": 250.0,
+      "provenance": {
+        "raw_reading": "2.5",
+        "raw_unit": "hPa",
+        "unit_key": "hpa",
+        "factor_to_pa": "100",
+        "pa_exact": "250",
+        "decimal_places": 1,
+        "significant_digits": 2,
+        "resolution_pa": "10",
+        "pa_preserved": 250.0,
+        "pa_significant": 250.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": null
+      }
+    },
+    {
+      "reading_id": "D-11",
+      "visit_id": "W-1147",
+      "has_old_text": true,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": "复检风压 0.500 kPa",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      },
+      "raw_reading": "0.500",
+      "raw_unit": "kPa",
+      "factor_to_pa": "1000",
+      "converted_pa": "500",
+      "recorded_pa": 500.0,
+      "pa_preserved": 500.0,
+      "pa_significant": 500.0,
+      "provenance": {
+        "raw_reading": "0.500",
+        "raw_unit": "kPa",
+        "unit_key": "kpa",
+        "factor_to_pa": "1000",
+        "pa_exact": "500",
+        "decimal_places": 3,
+        "significant_digits": 3,
+        "resolution_pa": "1",
+        "pa_preserved": 500.0,
+        "pa_significant": 500.0,
+        "origin": "old_detail",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": null
+      }
+    },
+    {
+      "reading_id": "D-12",
+      "visit_id": "W-1147",
+      "has_old_text": false,
+      "dual_write": false,
+      "cross_check": null,
+      "source": {
+        "field": "detail",
+        "text": null,
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+      },
+      "raw_reading": "60",
+      "raw_unit": "Pa",
+      "factor_to_pa": "1",
+      "converted_pa": "60",
+      "recorded_pa": 60.0,
+      "pa_preserved": 60.0,
+      "pa_significant": 60.0,
+      "provenance": {
+        "raw_reading": "60",
+        "raw_unit": "Pa",
+        "unit_key": "pa",
+        "factor_to_pa": "1",
+        "pa_exact": "60",
+        "decimal_places": 0,
+        "significant_digits": 2,
+        "resolution_pa": "1",
+        "pa_preserved": 60.0,
+        "pa_significant": 60.0,
+        "origin": "new_columns",
+        "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+        "cross_check": null
+      }
+    }
+  ],
+  "counts": {
+    "orders_total": 5,
+    "orders_restored": 3,
+    "orders_quarantined": 2,
+    "readings_restored": 7,
+    "readings_in_quarantine": 4,
+    "pressure_values": 5,
+    "dual_write_checked": 3
+  },
+  "readback_reconciliation": {
+    "report": "readback_reconciliation",
+    "source": "/workspace/restoration/output/restored_new_table.csv",
+    "new_table_sha256": "3119d10bd281ad5d3a614c1826112a3ffc0175e1b55c01690f2594dd6479bddc",
+    "rows_read_back": 7,
+    "rows_expected": 7,
+    "checks": [
+      {
+        "check": "行数一致",
+        "ok": true,
+        "detail": {
+          "readback": 7,
+          "expected": 7
+        }
+      },
+      {
+        "check": "主键集合一致",
+        "ok": true,
+        "detail": {
+          "missing": [],
+          "unexpected": []
+        }
+      },
+      {
+        "check": "D-2 风压为空",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "check": "D-3 风压为空",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "check": "D-6 Pa 回读一致",
+        "ok": true,
+        "detail": {
+          "readback": "1200.0",
+          "expected": "1200"
+        }
+      },
+      {
+        "check": "D-6 换算可追溯",
+        "ok": true,
+        "detail": {
+          "raw_reading": "1.20",
+          "raw_unit": "kPa"
+        }
+      },
+      {
+        "check": "D-4 Pa 回读一致",
+        "ok": true,
+        "detail": {
+          "readback": "764.9187",
+          "expected": "764.9187"
+        }
+      },
+      {
+        "check": "D-4 换算可追溯",
+        "ok": true,
+        "detail": {
+          "raw_reading": "78",
+          "raw_unit": "mmH₂O"
+        }
+      },
+      {
+        "check": "D-10 Pa 回读一致",
+        "ok": true,
+        "detail": {
+          "readback": "250.0",
+          "expected": "250"
+        }
+      },
+      {
+        "check": "D-10 换算可追溯",
+        "ok": true,
+        "detail": {
+          "raw_reading": "2.5",
+          "raw_unit": "hPa"
+        }
+      },
+      {
+        "check": "D-11 Pa 回读一致",
+        "ok": true,
+        "detail": {
+          "readback": "500.0",
+          "expected": "500"
+        }
+      },
+      {
+        "check": "D-11 换算可追溯",
+        "ok": true,
+        "detail": {
+          "raw_reading": "0.500",
+          "raw_unit": "kPa"
+        }
+      },
+      {
+        "check": "D-12 Pa 回读一致",
+        "ok": true,
+        "detail": {
+          "readback": "60.0",
+          "expected": "60"
+        }
+      },
+      {
+        "check": "D-12 换算可追溯",
+        "ok": true,
+        "detail": {
+          "raw_reading": "60",
+          "raw_unit": "Pa"
+        }
+      },
+      {
+        "check": "隔离单未泄漏进新表",
+        "ok": true,
+        "detail": {
+          "leaked": []
+        }
+      }
+    ],
+    "mismatches": [],
+    "reconciled": true,
+    "status": "reconciled"
+  },
+  "summary": "复原 3 张维修单、7 条测记；隔离 2 张问题维修单（W-1126、W-1142）。",
+  "restored_count": 3,
+  "quarantined_count": 2,
+  "ok": true
+}

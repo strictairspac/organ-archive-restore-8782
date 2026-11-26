@@ -1,0 +1,8 @@
+reading_id,visit_id,pressure_reading_text,pressure_unit_raw,pressure_unit,wind_pressure_pa,wind_pressure_pa_exact,wind_pressure_pa_preserved,wind_pressure_pa_sigfig,detail,restoration_status
+D-2,W-1131,,,,,,,,主音栓调为 441 Hz,restored
+D-3,W-1131,,,,,,,,更换演奏台触点	四组,restored
+D-6,W-1131,1.20,kPa,Pa,1200.0,1200,1200.0,1200.0,主管静压 1.20 kPa，稳定,restored
+D-4,W-1138,78,mmH₂O,Pa,764.9187,764.9187,765.0,760.0,压力读数 78 mmH₂O,restored
+D-10,W-1147,2.5,hPa,Pa,250.0,250,250.0,250.0,风箱余压 2.5 hPa,restored
+D-11,W-1147,0.500,kPa,Pa,500.0,500,500.0,500.0,复检风压 0.500 kPa,restored
+D-12,W-1147,60,Pa,Pa,60.0,60,60.0,60.0,,restored

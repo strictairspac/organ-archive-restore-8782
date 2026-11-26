@@ -1,0 +1,302 @@
+[
+  {
+    "reading_id": "D-1",
+    "visit_id": "W-1126",
+    "has_old_text": true,
+    "dual_write": false,
+    "cross_check": null,
+    "source": {
+      "field": "detail",
+      "text": "低音风箱补胶\n连续试吹十分钟",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+    }
+  },
+  {
+    "reading_id": "D-8",
+    "visit_id": "W-1126",
+    "has_old_text": true,
+    "dual_write": false,
+    "cross_check": null,
+    "source": {
+      "field": "detail",
+      "text": "压力读数 6 格，指针反应迟滞",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+    }
+  },
+  {
+    "reading_id": "D-2",
+    "visit_id": "W-1131",
+    "has_old_text": true,
+    "dual_write": false,
+    "cross_check": null,
+    "source": {
+      "field": "detail",
+      "text": "主音栓调为 441 Hz",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+    }
+  },
+  {
+    "reading_id": "D-3",
+    "visit_id": "W-1131",
+    "has_old_text": true,
+    "dual_write": false,
+    "cross_check": null,
+    "source": {
+      "field": "detail",
+      "text": "更换演奏台触点\t四组",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+    }
+  },
+  {
+    "reading_id": "D-6",
+    "visit_id": "W-1131",
+    "has_old_text": true,
+    "dual_write": true,
+    "cross_check": {
+      "matched": true,
+      "pa_a": "1200",
+      "pa_b": "1200",
+      "difference_pa": "0",
+      "tolerance_pa": "5.0000012"
+    },
+    "source": {
+      "field": "detail",
+      "text": "主管静压 1.20 kPa，稳定",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+    },
+    "raw_reading": "1.20",
+    "raw_unit": "kPa",
+    "factor_to_pa": "1000",
+    "converted_pa": "1200",
+    "recorded_pa": 1200.0,
+    "pa_preserved": 1200.0,
+    "pa_significant": 1200.0,
+    "provenance": {
+      "raw_reading": "1.20",
+      "raw_unit": "kPa",
+      "unit_key": "kpa",
+      "factor_to_pa": "1000",
+      "pa_exact": "1200",
+      "decimal_places": 2,
+      "significant_digits": 3,
+      "resolution_pa": "10",
+      "pa_preserved": 1200.0,
+      "pa_significant": 1200.0,
+      "origin": "old_detail",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+      "cross_check": {
+        "matched": true,
+        "pa_a": "1200",
+        "pa_b": "1200",
+        "difference_pa": "0",
+        "tolerance_pa": "5.0000012"
+      }
+    }
+  },
+  {
+    "reading_id": "D-4",
+    "visit_id": "W-1138",
+    "has_old_text": true,
+    "dual_write": true,
+    "cross_check": {
+      "matched": true,
+      "pa_a": "764.9187",
+      "pa_b": "765",
+      "difference_pa": "0.0813",
+      "tolerance_pa": "4.903325765"
+    },
+    "source": {
+      "field": "detail",
+      "text": "压力读数 78 mmH₂O",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+    },
+    "raw_reading": "78",
+    "raw_unit": "mmH₂O",
+    "factor_to_pa": "9.80665",
+    "converted_pa": "764.9187",
+    "recorded_pa": 764.9187,
+    "pa_preserved": 765.0,
+    "pa_significant": 760.0,
+    "provenance": {
+      "raw_reading": "78",
+      "raw_unit": "mmH₂O",
+      "unit_key": "mmh2o",
+      "factor_to_pa": "9.80665",
+      "pa_exact": "764.9187",
+      "decimal_places": 0,
+      "significant_digits": 2,
+      "resolution_pa": "9.80665",
+      "pa_preserved": 765.0,
+      "pa_significant": 760.0,
+      "origin": "old_detail",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+      "cross_check": {
+        "matched": true,
+        "pa_a": "764.9187",
+        "pa_b": "765",
+        "difference_pa": "0.0813",
+        "tolerance_pa": "4.903325765"
+      }
+    }
+  },
+  {
+    "reading_id": "D-5",
+    "visit_id": "W-1142",
+    "has_old_text": true,
+    "dual_write": false,
+    "cross_check": null,
+    "source": {
+      "field": "detail",
+      "text": "三号配重松脱",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+    }
+  },
+  {
+    "reading_id": "D-9",
+    "visit_id": "W-1142",
+    "has_old_text": true,
+    "dual_write": true,
+    "cross_check": {
+      "matched": false,
+      "pa_a": "784.532",
+      "pa_b": "900",
+      "difference_pa": "115.468",
+      "tolerance_pa": "5.0000009"
+    },
+    "source": {
+      "field": "detail",
+      "text": "风压 80 mmH₂O",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+    },
+    "raw_reading": "80",
+    "raw_unit": "mmH₂O",
+    "factor_to_pa": "9.80665",
+    "converted_pa": "784.532",
+    "recorded_pa": 784.532,
+    "pa_preserved": 785.0,
+    "pa_significant": 780.0,
+    "provenance": {
+      "raw_reading": "80",
+      "raw_unit": "mmH₂O",
+      "unit_key": "mmh2o",
+      "factor_to_pa": "9.80665",
+      "pa_exact": "784.532",
+      "decimal_places": 0,
+      "significant_digits": 2,
+      "resolution_pa": "9.80665",
+      "pa_preserved": 785.0,
+      "pa_significant": 780.0,
+      "origin": "old_detail",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+      "cross_check": {
+        "matched": false,
+        "pa_a": "784.532",
+        "pa_b": "900",
+        "difference_pa": "115.468",
+        "tolerance_pa": "5.0000009"
+      }
+    }
+  },
+  {
+    "reading_id": "D-10",
+    "visit_id": "W-1147",
+    "has_old_text": true,
+    "dual_write": false,
+    "cross_check": null,
+    "source": {
+      "field": "detail",
+      "text": "风箱余压 2.5 hPa",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+    },
+    "raw_reading": "2.5",
+    "raw_unit": "hPa",
+    "factor_to_pa": "100",
+    "converted_pa": "250",
+    "recorded_pa": 250.0,
+    "pa_preserved": 250.0,
+    "pa_significant": 250.0,
+    "provenance": {
+      "raw_reading": "2.5",
+      "raw_unit": "hPa",
+      "unit_key": "hpa",
+      "factor_to_pa": "100",
+      "pa_exact": "250",
+      "decimal_places": 1,
+      "significant_digits": 2,
+      "resolution_pa": "10",
+      "pa_preserved": 250.0,
+      "pa_significant": 250.0,
+      "origin": "old_detail",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+      "cross_check": null
+    }
+  },
+  {
+    "reading_id": "D-11",
+    "visit_id": "W-1147",
+    "has_old_text": true,
+    "dual_write": false,
+    "cross_check": null,
+    "source": {
+      "field": "detail",
+      "text": "复检风压 0.500 kPa",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+    },
+    "raw_reading": "0.500",
+    "raw_unit": "kPa",
+    "factor_to_pa": "1000",
+    "converted_pa": "500",
+    "recorded_pa": 500.0,
+    "pa_preserved": 500.0,
+    "pa_significant": 500.0,
+    "provenance": {
+      "raw_reading": "0.500",
+      "raw_unit": "kPa",
+      "unit_key": "kpa",
+      "factor_to_pa": "1000",
+      "pa_exact": "500",
+      "decimal_places": 3,
+      "significant_digits": 3,
+      "resolution_pa": "1",
+      "pa_preserved": 500.0,
+      "pa_significant": 500.0,
+      "origin": "old_detail",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+      "cross_check": null
+    }
+  },
+  {
+    "reading_id": "D-12",
+    "visit_id": "W-1147",
+    "has_old_text": false,
+    "dual_write": false,
+    "cross_check": null,
+    "source": {
+      "field": "detail",
+      "text": null,
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640"
+    },
+    "raw_reading": "60",
+    "raw_unit": "Pa",
+    "factor_to_pa": "1",
+    "converted_pa": "60",
+    "recorded_pa": 60.0,
+    "pa_preserved": 60.0,
+    "pa_significant": 60.0,
+    "provenance": {
+      "raw_reading": "60",
+      "raw_unit": "Pa",
+      "unit_key": "pa",
+      "factor_to_pa": "1",
+      "pa_exact": "60",
+      "decimal_places": 0,
+      "significant_digits": 2,
+      "resolution_pa": "1",
+      "pa_preserved": 60.0,
+      "pa_significant": 60.0,
+      "origin": "new_columns",
+      "source_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+      "cross_check": null
+    }
+  }
+]

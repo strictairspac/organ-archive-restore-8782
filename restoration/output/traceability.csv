@@ -1,0 +1,12 @@
+reading_id,visit_id,dual_write,raw_reading,raw_unit,factor_to_pa,converted_pa,recorded_pa
+D-1,W-1126,False,,,,,
+D-8,W-1126,False,,,,,
+D-2,W-1131,False,,,,,
+D-3,W-1131,False,,,,,
+D-6,W-1131,True,1.20,kPa,1000,1200,1200.0
+D-4,W-1138,True,78,mmH₂O,9.80665,764.9187,764.9187
+D-5,W-1142,False,,,,,
+D-9,W-1142,True,80,mmH₂O,9.80665,784.532,784.532
+D-10,W-1147,False,2.5,hPa,100,250,250.0
+D-11,W-1147,False,0.500,kPa,1000,500,500.0
+D-12,W-1147,False,60,Pa,1,60,60.0

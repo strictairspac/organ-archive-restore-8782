@@ -1,0 +1,129 @@
+[
+  {
+    "visit_id": "W-1126",
+    "order_id": "W-1126",
+    "reason_codes": [
+      "unit_undetermined"
+    ],
+    "issues": [
+      {
+        "code": "unit_undetermined",
+        "detail_code": "not_pressure_unit",
+        "reading_id": "D-8",
+        "message": "标注为风压，但单位 '格' 不是可换算的压力单位"
+      }
+    ],
+    "order": {
+      "visit_id": "W-1126",
+      "organ_id": "ORG-17",
+      "service_day": "2026-11-02",
+      "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+      "巡修备注": "低音风箱补胶后观察；防潮管常开。",
+      "organ": {
+        "organ_id": "ORG-17",
+        "label": "橡山礼堂管风琴"
+      }
+    },
+    "visit": {
+      "visit_id": "W-1126",
+      "organ_id": "ORG-17",
+      "service_day": "2026-11-02",
+      "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+      "巡修备注": "低音风箱补胶后观察；防潮管常开。",
+      "organ": {
+        "organ_id": "ORG-17",
+        "label": "橡山礼堂管风琴"
+      }
+    },
+    "readings": [
+      {
+        "reading_id": "D-1",
+        "visit_id": "W-1126",
+        "detail": "低音风箱补胶\n连续试吹十分钟",
+        "wind_pressure_pa": null,
+        "pressure_pa": null
+      },
+      {
+        "reading_id": "D-8",
+        "visit_id": "W-1126",
+        "detail": "压力读数 6 格，指针反应迟滞",
+        "wind_pressure_pa": null,
+        "pressure_pa": null
+      }
+    ],
+    "reading_ids": [
+      "D-1",
+      "D-8"
+    ],
+    "patrol_remark": "低音风箱补胶后观察；防潮管常开。",
+    "scope": "whole_repair_order"
+  },
+  {
+    "visit_id": "W-1142",
+    "order_id": "W-1142",
+    "reason_codes": [
+      "readings_mismatch"
+    ],
+    "issues": [
+      {
+        "code": "readings_mismatch",
+        "reading_id": "D-9",
+        "message": "两种写法换算后对不上：原文 784.532 Pa vs 新表 900 Pa（差 115.468 Pa，容差 5.0000009 Pa）",
+        "comparison": {
+          "matched": false,
+          "pa_a": "784.532",
+          "pa_b": "900",
+          "difference_pa": "115.468",
+          "tolerance_pa": "5.0000009"
+        }
+      }
+    ],
+    "order": {
+      "visit_id": "W-1142",
+      "organ_id": "ORG-31",
+      "service_day": "2026-11-18",
+      "patrol_remark": "三号配重松脱，另核风压。",
+      "巡修备注": "三号配重松脱，另核风压。",
+      "organ": {
+        "organ_id": "ORG-31",
+        "label": "青松排练厅管风琴"
+      }
+    },
+    "visit": {
+      "visit_id": "W-1142",
+      "organ_id": "ORG-31",
+      "service_day": "2026-11-18",
+      "patrol_remark": "三号配重松脱，另核风压。",
+      "巡修备注": "三号配重松脱，另核风压。",
+      "organ": {
+        "organ_id": "ORG-31",
+        "label": "青松排练厅管风琴"
+      }
+    },
+    "readings": [
+      {
+        "reading_id": "D-5",
+        "visit_id": "W-1142",
+        "detail": "三号配重松脱",
+        "wind_pressure_pa": null,
+        "pressure_pa": null
+      },
+      {
+        "reading_id": "D-9",
+        "visit_id": "W-1142",
+        "detail": "风压 80 mmH₂O",
+        "pressure_reading": "0.90",
+        "pressure_unit": "kPa",
+        "inspector": "yangfan",
+        "wind_pressure_pa": null,
+        "pressure_pa": null
+      }
+    ],
+    "reading_ids": [
+      "D-5",
+      "D-9"
+    ],
+    "patrol_remark": "三号配重松脱，另核风压。",
+    "scope": "whole_repair_order"
+  }
+]

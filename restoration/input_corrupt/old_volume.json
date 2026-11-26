@@ -1,0 +1,47 @@
+{
+  "fixture": "organ-ledger-2026-11.copy",
+  "title": "十一月维修卷（风压兼容复原样例）",
+  "organs": [
+    {"organ_id": "ORG-17", "label": "橡山礼堂管风琴"},
+    {"organ_id": "ORG-22", "label": "澄木教学厅管风琴"},
+    {"organ_id": "ORG-31", "label": "青松排练厅管风琴"}
+  ],
+  "visits": [
+    {
+      "visit_id": "W-1126", "organ_id": "ORG-17", "service_day": "2026-11-02",
+      "patrol_remark": "低音风箱补胶后观察；防潮管常开。"
+    },
+    {
+      "visit_id": "W-1131", "organ_id": "ORG-17", "service_day": "2026-11-10",
+      "patrol_remark": "巡修：触点四组已换，后场漏风待复查。"
+    },
+    {
+      "visit_id": "W-1138", "organ_id": "ORG-22", "service_day": "2026-11-15",
+      "patrol_remark": "北侧音管偏低，复测需搭架；备注含\t制表符与首尾空格。 "
+    },
+    {
+      "visit_id": "W-1142", "organ_id": "ORG-31", "service_day": "2026-11-18",
+      "patrol_remark": "三号配重松脱，另核风压。"
+    },
+    {
+      "visit_id": "W-1247", "organ_id": "ORG-22", "service_day": "2026-11-20",
+      "patrol_remark": "新厅首次巡修，稳压观察。"
+    }
+  ],
+  "readings": [
+    {"reading_id": "D-1", "visit_id": "W-1126", "detail": "低音风箱补胶\n连续试吹十分钟"},
+    {"reading_id": "D-8", "visit_id": "W-1126", "detail": "压力读数 6 格，指针反应迟滞"},
+
+    {"reading_id": "D-2", "visit_id": "W-1131", "detail": "主音栓调为 441 Hz"},
+    {"reading_id": "D-3", "visit_id": "W-1131", "detail": "更换演奏台触点\t四组"},
+    {"reading_id": "D-6", "visit_id": "W-1131", "detail": "主管静压 1.20 kPa，稳定"},
+
+    {"reading_id": "D-4", "visit_id": "W-1138", "detail": "压力读数 78 mmH₂O"},
+
+    {"reading_id": "D-5", "visit_id": "W-1142", "detail": "三号配重松脱"},
+    {"reading_id": "D-9", "visit_id": "W-1142", "detail": "风压 80 mmH₂O"},
+
+    {"reading_id": "D-10", "visit_id": "W-1147", "detail": "风箱余压 2.5 hPa"},
+    {"reading_id": "D-11", "visit_id": "W-1147", "detail": "复检风压 0.500 kPa"}
+  ]
+}

@@ -62,4 +62,22 @@ docker compose up -d --build --wait
 
 COPY 使用隔离临时表和应用层归档卷。覆盖数据恢复与依赖核验，整库 DDL、角色和 WAL 在范围之外。 当前界面用 JSON 编辑业务资料，以 JSON 下载证据。过程和截图保存在批次的 [验收记录](../../test-artifacts/gb-6111/TESTING.md)。
 
+## 风压兼容复原（旧卷原文 / 新表读数单位）
+
+旧卷把风压写在测记 `detail` 原文（如 `压力读数 78 mmH₂O`），新卷单列 `pressure_reading`、
+`pressure_unit`。增量实现在 `backend/src/domain/pressure_restore.py`（仅标准库，可 `python -I`
+运行）：先按 SHA-256/UTF-8 核验旧卷原始字节，再把风压统一换算为 Pa（保留完整精度与“按原读数
+精度”的帕值），同一测记两种写法按换算值核对；单位无法确定或两边对不上时隔离**整张维修单**，
+巡修备注逐字保留，其余单据照常复原；最终分别输出「原卷核验」与「新表回读对账」两份证据，每条
+换算可追溯到原始读数与原卷摘要。
+
+```sh
+python3 -I /workspace/pressure_restore.py            # 跑 restoration/input 样例并出报告
+(cd backend && python3 scripts/acceptance_check.py)  # 18 条验收口径，退出码 0 表示全过
+python3 -I backend/tests/test_pressure_restore.py   # 30 个用例（也可被 pytest 收集）
+```
+
+规则、字段别名、返回结构与样例结论见 `/workspace/RESTORATION.md`，验收记录见
+[test-artifacts/gb-6111/TESTING.md](../../test-artifacts/gb-6111/TESTING.md)。
+
 [MIT License](LICENSE)

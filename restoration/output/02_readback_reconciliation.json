@@ -1,0 +1,125 @@
+{
+  "report": "readback_reconciliation",
+  "source": "/workspace/restoration/output/restored_new_table.csv",
+  "new_table_sha256": "3119d10bd281ad5d3a614c1826112a3ffc0175e1b55c01690f2594dd6479bddc",
+  "rows_read_back": 7,
+  "rows_expected": 7,
+  "checks": [
+    {
+      "check": "行数一致",
+      "ok": true,
+      "detail": {
+        "readback": 7,
+        "expected": 7
+      }
+    },
+    {
+      "check": "主键集合一致",
+      "ok": true,
+      "detail": {
+        "missing": [],
+        "unexpected": []
+      }
+    },
+    {
+      "check": "D-2 风压为空",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "D-3 风压为空",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "D-6 Pa 回读一致",
+      "ok": true,
+      "detail": {
+        "readback": "1200.0",
+        "expected": "1200"
+      }
+    },
+    {
+      "check": "D-6 换算可追溯",
+      "ok": true,
+      "detail": {
+        "raw_reading": "1.20",
+        "raw_unit": "kPa"
+      }
+    },
+    {
+      "check": "D-4 Pa 回读一致",
+      "ok": true,
+      "detail": {
+        "readback": "764.9187",
+        "expected": "764.9187"
+      }
+    },
+    {
+      "check": "D-4 换算可追溯",
+      "ok": true,
+      "detail": {
+        "raw_reading": "78",
+        "raw_unit": "mmH₂O"
+      }
+    },
+    {
+      "check": "D-10 Pa 回读一致",
+      "ok": true,
+      "detail": {
+        "readback": "250.0",
+        "expected": "250"
+      }
+    },
+    {
+      "check": "D-10 换算可追溯",
+      "ok": true,
+      "detail": {
+        "raw_reading": "2.5",
+        "raw_unit": "hPa"
+      }
+    },
+    {
+      "check": "D-11 Pa 回读一致",
+      "ok": true,
+      "detail": {
+        "readback": "500.0",
+        "expected": "500"
+      }
+    },
+    {
+      "check": "D-11 换算可追溯",
+      "ok": true,
+      "detail": {
+        "raw_reading": "0.500",
+        "raw_unit": "kPa"
+      }
+    },
+    {
+      "check": "D-12 Pa 回读一致",
+      "ok": true,
+      "detail": {
+        "readback": "60.0",
+        "expected": "60"
+      }
+    },
+    {
+      "check": "D-12 换算可追溯",
+      "ok": true,
+      "detail": {
+        "raw_reading": "60",
+        "raw_unit": "Pa"
+      }
+    },
+    {
+      "check": "隔离单未泄漏进新表",
+      "ok": true,
+      "detail": {
+        "leaked": []
+      }
+    }
+  ],
+  "mismatches": [],
+  "reconciled": true,
+  "status": "reconciled"
+}

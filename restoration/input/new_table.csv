@@ -1,0 +1,5 @@
+reading_id,visit_id,pressure_reading,pressure_unit,inspector
+D-4,W-1138,765,Pa,yangfan
+D-6,W-1131,1200,Pa,yangfan
+D-9,W-1142,0.90,kPa,yangfan
+D-12,W-1147,60,Pa,new-volume

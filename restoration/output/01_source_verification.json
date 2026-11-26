@@ -1,0 +1,15 @@
+{
+  "report": "source_verification",
+  "name": "old_volume.json",
+  "path": "/workspace/restoration/input/old_volume.json",
+  "bytes": 2095,
+  "sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+  "expected_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+  "sidecar_sha256": "13db4f568dc2cc194311b262387d613b21171432ee0c084d36914110f4a75640",
+  "digest_match": true,
+  "utf8_decodable": true,
+  "bom_utf8": false,
+  "contains_nul": false,
+  "status": "verified",
+  "verified": true
+}
